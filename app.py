@@ -1,3 +1,4 @@
+import gzip
 import pickle
 import string
 
