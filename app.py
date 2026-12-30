@@ -41,7 +41,7 @@ def transform_text(text):
 with open('vectorizer.pkl', 'rb') as f:
     tfidf = pickle.load(f)
 
-with open('model.pkl', 'rb') as f:
+with gzip.open('model.pkl.gz', 'rb') as f:
     model = pickle.load(f)
 
 st.title("SMS Spam Classifier")
